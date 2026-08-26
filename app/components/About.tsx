@@ -10,11 +10,11 @@ export default function About() {
     >
       <div className="max-w-5xl mx-auto px-6 relative z-10">
         <FadeIn>
-          {/* Üst — ikon sol, metin sağ */}
-          <div className="flex gap-16 items-center mb-0">
+          {/* upper - icon left, text right (for mobile it is under) */}
+          <div className="flex flex-col md:flex-row gap-8 md:gap-16 items-center mb-0">
             {/* Sol — ikonlar */}
-            <div className="flex-1 flex">
-              <div className="relative w-48 h-48 z-10">
+            <div className="flex-1 flex justify-center md:justify-start">
+              <div className="relative w-40 h-40 sm:w-48 sm:h-48 z-10">
                 <div
                   className="absolute inset-0 rounded-3xl opacity-20"
                   style={{
@@ -23,20 +23,34 @@ export default function About() {
                 ></div>
                 <div className="absolute inset-0 flex flex-col items-center justify-center gap-3">
                   <div className="flex gap-4">
-                    <FaDatabase size={32} style={{ color: "#5eead4" }} />
-                    <FaReact size={32} style={{ color: "#d8b4fe" }} />
+                    <FaDatabase
+                      size={28}
+                      style={{ color: "#5eead4" }}
+                      className="sm:w-8 sm:h-8"
+                    />
+                    <FaReact
+                      size={28}
+                      style={{ color: "#d8b4fe" }}
+                      className="sm:w-8 sm:h-8"
+                    />
                   </div>
                   <div className="flex gap-4">
-                    <FaHtml5 size={32} style={{ color: "#fb923c" }} />
-                    <SiNextdotjs size={32} className="text-zinc-700" />
+                    <FaHtml5
+                      size={28}
+                      style={{ color: "#fb923c" }}
+                      className="sm:w-8 sm:h-8"
+                    />
+                    <SiNextdotjs
+                      size={28}
+                      className="text-zinc-700 sm:w-8 sm:h-8"
+                    />
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Sağ — metin */}
-
-            <div className="flex-1 relative z-10">
+            {/* right - text */}
+            <div className="flex-1 relative z-10 text-center md:text-left">
               <h2 className="text-lg font-medium mb-4">About</h2>
               <p className="text-zinc-600 leading-relaxed">
                 My journey started with data and processes. I currently work as

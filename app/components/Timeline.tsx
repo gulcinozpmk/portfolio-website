@@ -7,7 +7,7 @@ export default function Timeline() {
   return (
     <section id="timeline" className="py-16 border-b border-zinc-200">
       <div className="max-w-5xl mx-auto px-6">
-        <div className="grid grid-cols-4 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
           <SlideIn delay={0}>
             <div
               className="rounded-xl border border-zinc-200 p-4 border-l-4 h-full"
